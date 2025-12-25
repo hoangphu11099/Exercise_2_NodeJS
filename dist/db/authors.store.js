@@ -1,0 +1,9 @@
+export const authors = [
+    { id: 1, name: "Haruki Murakami", country: "Japan", birthYear: 1949 },
+    { id: 2, name: "George Orwell", country: "UK", birthYear: 1903 },
+];
+let nextAuthorId = authors.length > 0 ? Math.max(...authors.map((a) => a.id)) + 1 : 1;
+export function getNextAuthorId() {
+    return nextAuthorId++;
+}
+//# sourceMappingURL=authors.store.js.map
